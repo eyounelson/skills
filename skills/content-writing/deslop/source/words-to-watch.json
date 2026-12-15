@@ -1,14 +1,16 @@
 {
-  "revid": 1383697236,
-  "timestamp": "2026-11-04T06:08:39Z",
+  "revid": 1391530170,
+  "timestamp": "2026-12-14T21:03:48Z",
   "headings": [
     "Caveats",
     "  AI detection tools",
     "  Your detection ability",
     "Content",
     "  Undue emphasis on significance, legacy, and broader trends",
-    "  Canned emphasis on notability, attribution, and media coverage",
-    "  Undue emphasis on identification by primary or tertiary sources",
+    "    Claims that a topic has influenced discussions about related topics",
+    "  Undue emphasis on notability, attribution, and media coverage",
+    "    Undue emphasis on identification by primary or tertiary sources",
+    "    Undue emphasis on online presence",
     "  Superficial analyses",
     "  Vague expression of connection or association",
     "  Vague attributions and overgeneralization of opinions",
@@ -27,12 +29,13 @@
     "Communication intended for the user",
     "  Collaborative communication",
     "  Hedging disclaimers about source availability and recommended usage",
-    "    2023-24",
-    "    2024-25",
-    "    Mid-2026-present",
+    "    Mid-2026–present",
+    "    2024–2025",
+    "    2023–2024",
     "  Phrasal templates and placeholder text",
     "    Date placeholders",
     "    URL placeholders",
+    "  Editing instructions/annotations in HTML comments",
     "Markup irregularities",
     "Citations",
     "  Broken external links",
@@ -59,7 +62,6 @@
     "  Permissions gaming",
     "  Differences between LLMs",
     "  Biases in content",
-    "    Pro-authoritarian bias",
     "Signs of human writing",
     "  Age of text relative to ChatGPT launch",
     "  Ability to explain one's own editorial choices",
@@ -158,62 +160,67 @@
     },
     {
       "section": "Undue emphasis on significance, legacy, and broader trends",
-      "phrase": "distinction [matters/is important] because",
+      "phrase": "forms part of the wider''',",
       "historical": false
     },
     {
-      "section": "Canned emphasis on notability, attribution, and media coverage",
+      "section": "Undue emphasis on significance, legacy, and broader trends",
+      "phrase": "has/have shaped conversations/discussions/debate about",
+      "historical": false
+    },
+    {
+      "section": "Undue emphasis on notability, attribution, and media coverage",
       "phrase": "independent coverage",
       "historical": false
     },
     {
-      "section": "Canned emphasis on notability, attribution, and media coverage",
+      "section": "Undue emphasis on notability, attribution, and media coverage",
       "phrase": "local/regional/national/[country name] media outlets",
       "historical": false
     },
     {
-      "section": "Canned emphasis on notability, attribution, and media coverage",
+      "section": "Undue emphasis on notability, attribution, and media coverage",
       "phrase": "music/business/tech outlets",
       "historical": false
     },
     {
-      "section": "Canned emphasis on notability, attribution, and media coverage",
+      "section": "Undue emphasis on notability, attribution, and media coverage",
       "phrase": "trade publications",
       "historical": false
     },
     {
-      "section": "Canned emphasis on notability, attribution, and media coverage",
+      "section": "Undue emphasis on notability, attribution, and media coverage",
       "phrase": "cited/featured/profiled in",
       "historical": false
     },
     {
-      "section": "Canned emphasis on notability, attribution, and media coverage",
-      "phrase": "written by a leading expert",
-      "historical": false
-    },
-    {
-      "section": "Canned emphasis on notability, attribution, and media coverage",
-      "phrase": "active social media presence",
-      "historical": false
-    },
-    {
-      "section": "Undue emphasis on identification by primary or tertiary sources",
+      "section": "Undue emphasis on notability, attribution, and media coverage",
       "phrase": "Databases/records/listings/filings/materials identify/list/describe [article subject] as...",
       "historical": false
     },
     {
-      "section": "Undue emphasis on identification by primary or tertiary sources",
+      "section": "Undue emphasis on notability, attribution, and media coverage",
       "phrase": "was identified by [source] as [fact]...",
       "historical": false
     },
     {
-      "section": "Undue emphasis on identification by primary or tertiary sources",
+      "section": "Undue emphasis on notability, attribution, and media coverage",
       "phrase": "is listed in",
       "historical": false
     },
     {
-      "section": "Undue emphasis on identification by primary or tertiary sources",
-      "phrase": "his/her professional profile lists",
+      "section": "Undue emphasis on notability, attribution, and media coverage",
+      "phrase": "their professional profile lists",
+      "historical": false
+    },
+    {
+      "section": "Undue emphasis on notability, attribution, and media coverage",
+      "phrase": "maintains an active / a strong digital presence",
+      "historical": false
+    },
+    {
+      "section": "Undue emphasis on notability, attribution, and media coverage",
+      "phrase": "social media presence",
       "historical": false
     },
     {
@@ -762,8 +769,18 @@
       "historical": false
     },
     {
-      "section": "Collaborative communication",
-      "phrase": "..., [check/verify/confirm]... ...before [publishing/publication/submitting]",
+      "section": "Hedging disclaimers about source availability and recommended usage",
+      "phrase": "[claim] should be [treated/presented] as... rather than...",
+      "historical": false
+    },
+    {
+      "section": "Hedging disclaimers about source availability and recommended usage",
+      "phrase": "based on available information",
+      "historical": false
+    },
+    {
+      "section": "Hedging disclaimers about source availability and recommended usage",
+      "phrase": "...does not [by itself] establish that...",
       "historical": false
     },
     {
@@ -782,18 +799,28 @@
       "historical": false
     },
     {
-      "section": "Hedging disclaimers about source availability and recommended usage",
-      "phrase": "[claim] should be [treated/presented] as... rather than...",
+      "section": "Editing instructions/annotations in HTML comments",
+      "phrase": "[Add/Check/Verify/Confirm]... ...before [publishing/publication/submitting]",
       "historical": false
     },
     {
-      "section": "Hedging disclaimers about source availability and recommended usage",
-      "phrase": "based on available information",
+      "section": "Editing instructions/annotations in HTML comments",
+      "phrase": "Editor/drafting/submission note",
       "historical": false
     },
     {
-      "section": "Hedging disclaimers about source availability and recommended usage",
-      "phrase": "...does not by itself establish...",
+      "section": "Editing instructions/annotations in HTML comments",
+      "phrase": "...after the draft is accepted",
+      "historical": false
+    },
+    {
+      "section": "Editing instructions/annotations in HTML comments",
+      "phrase": "...once confirmed/available",
+      "historical": false
+    },
+    {
+      "section": "Editing instructions/annotations in HTML comments",
+      "phrase": "source audit",
       "historical": false
     },
     {
